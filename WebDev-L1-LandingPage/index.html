@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BrewBox | Fresh-roasted coffee, delivered monthly</title>
+    <meta
+      name="description"
+      content="BrewBox delivers small-batch roasted coffee to your door every month."
+    />
+
+    <!-- Google Fonts: DM Serif Display (headings) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== STICKY NAVBAR ===== -->
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="#home" class="logo">BrewBox</a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section class="hero" id="home">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <h1>Coffee roasted this week, at your door by Friday.</h1>
+            <p class="hero__sub">
+              Every month we send two small-batch bags from independent farms.
+              Grind size, roast level and pauses are up to you.
+            </p>
+            <a href="#contact" class="btn">Start your first box</a>
+          </div>
+
+          <!-- Decorative "box contents" card built with CSS only -->
+          <aside class="box-card" aria-label="Example of this month's box">
+            <h2 class="box-card__title">This month's box</h2>
+            <ul class="box-card__list">
+              <li><span>Huila, Colombia</span><span>Medium roast</span></li>
+              <li><span>Sidama, Ethiopia</span><span>Light roast</span></li>
+            </ul>
+            <p class="box-card__note">2 × 250 g · Free shipping</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ===== FEATURES ===== -->
+      <section class="section" id="features">
+        <div class="container">
+          <h2 class="section__title">Why people switch to BrewBox</h2>
+          <div class="grid">
+            <article class="feature">
+              <h3>Roasted to order</h3>
+              <p>
+                Beans are roasted after you order, never sitting on a shelf. You
+                taste the difference in the first cup.
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Ground your way</h3>
+              <p>
+                Choose whole bean, espresso, filter or French press. We grind it
+                just before packing.
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Skip or cancel anytime</h3>
+              <p>
+                Going away? Pause a month in two clicks. No fees, no phone
+                calls.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONIALS ===== -->
+      <section class="section section--dark" id="testimonials">
+        <div class="container">
+          <h2 class="section__title">What our customers say</h2>
+          <div class="grid">
+            <blockquote class="quote">
+              <p>
+                "The Ethiopian bag was better than anything from my local café.
+                I now plan my mornings around it."
+              </p>
+              <footer>Aisha K., Pune</footer>
+            </blockquote>
+            <blockquote class="quote">
+              <p>
+                "Pausing was easy when I travelled. The next box showed up
+                exactly when I got home."
+              </p>
+              <footer>Rohan M., Mumbai</footer>
+            </blockquote>
+            <blockquote class="quote">
+              <p>
+                "They grind it for my moka pot and it comes out perfect every
+                time."
+              </p>
+              <footer>Sara L., Bengaluru</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+      <div class="container footer__inner">
+        <div>
+          <a href="#home" class="logo">BrewBox</a>
+          <p class="footer__text">hello@brewbox.example<br />+91 00000 00000</p>
+        </div>
+        <ul class="footer__social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">X</a></li>
+        </ul>
+      </div>
+      <p class="footer__copy">
+        &copy; 2026 BrewBox. A fictional brand made for a learning project.
+      </p>
+    </footer>
+  </body>
+</html>
