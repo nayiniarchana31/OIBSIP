@@ -41,11 +41,11 @@ WebDev-L1-Portfolio/
 
 ## Demo Video
 
-[Watch the demo on LinkedIn](paste-your-linkedin-post-link-here)
+[Watch the demo on LinkedIn](https://lnkd.in/p/dhXEyJzc)
 
 ## Author
 
 Archana Nayini
 
 - GitHub: https://github.com/nayiniarchana31
-- LinkedIn: paste-your-linkedin-profile-link-here
+- LinkedIn: https://www.linkedin.com/in/archananayini3103/
