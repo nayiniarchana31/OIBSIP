@@ -1,0 +1,74 @@
+/* ===== Design tokens ===== */
+:root {
+  --ink: #12263a;
+  --teal: #1f8a8a;
+  --mist: #eaf3f3;
+  --white: #ffffff;
+  --danger: #c0392b;
+  --font: "Segoe UI", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Centre the card in the middle of the screen */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--mist);
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(18, 38, 58, 0.12);
+}
+
+h1 { font-size: 1.75rem; margin: 0 0 0.25rem; }
+.subtitle { margin: 0 0 1.5rem; color: #4a6072; }
+
+label { display: block; font-weight: 600; margin: 1rem 0 0.35rem; }
+
+input, select {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #cfdcdc;
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--white);
+}
+input:focus, select:focus, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--teal);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover { background: #17706f; }
+
+.error { min-height: 1.5rem; margin: 1rem 0 0; color: var(--danger); font-weight: 600; }
+
+.results { display: grid; gap: 0.5rem; margin-top: 0.5rem; }
+.result { display: flex; justify-content: space-between; padding: 0.75rem 1rem; background: var(--mist); border-radius: 10px; }
+.result strong { font-size: 1.1rem; }
+
+@media (max-width: 480px) {
+  .card { padding: 1.5rem; }
+  h1 { font-size: 1.5rem; }
+}
