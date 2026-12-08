@@ -47,7 +47,7 @@ WebDev-L1-TemperatureConverter/
 
 ## Demo Video
 
-[Watch the demo on LinkedIn](paste-your-linkedin-post-link-here)
+[Watch the demo on LinkedIn](https://lnkd.in/p/dWY4yKtz)
 
 ## Author
 
